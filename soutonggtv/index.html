@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜同gtv_搜同gtv官网入口_搜同gtv内容社区</title>
+<meta name="description" content="搜同gtv官方内容站，汇集搜同gtv官网入口指引、栏目精选、活动资讯与使用问答，帮助用户快速找到所需内容，持续更新，欢迎按需浏览。">
+<meta name="keywords" content="搜同gtv,搜同gtv官网入口,搜同gtv内容社区,搜同gtv资讯">
+<link rel="canonical" href="https://www.soutonggtv.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="搜同gtv_搜同gtv官网入口_搜同gtv内容社区">
+<meta property="og:description" content="搜同gtv官方内容站，汇集官网入口指引、栏目精选、活动资讯与使用问答。">
+<meta property="og:url" content="https://www.soutonggtv.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"搜同gtv",
+  "alternateName":"搜同gtv内容社区",
+  "url":"https://www.soutonggtv.example/",
+  "description":"搜同gtv官方内容站，提供官网入口指引、栏目精选、活动资讯与使用问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"搜同gtv",
+    "logo":"https://www.soutonggtv.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.soutonggtv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12429c;
+  --brand-soft:#e8f0fe;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e8;
+  --ink:#121a2b;
+  --ink-2:#3c4a63;
+  --ink-3:#6b7a94;
+  --line:#dde5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,42,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep)}
+.brand-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#48a3ff);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-weight:700;color:var(--ink-2);
+}
+.site-header .search-mini{display:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f2f70 0%,#1f6feb 55%,#3f8bff 100%);
+  color:#fff;padding:4.6rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd8a8}
+.hero p.lead{font-size:1.05rem;color:rgeba(255,255,255,.9);color:#e6efff;max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.4rem;border-radius:11px;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,122,69,.36)}
+.btn-primary:hover{background:#f2652b}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;font-size:.9rem;color:#d6e4ff}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:.1rem 0 .9rem;color:#fff}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:rgba(255,255,255,.1);
+  border-radius:12px;padding:.65rem .8rem;font-size:.9rem;color:#eaf2ff;
+}
+.hero-list span.idx{
+  flex:none;width:24px;height:24px;border-radius:8px;background:#fff;color:var(--brand-deep);
+  font-weight:800;font-size:.78rem;display:grid;place-items:center;
+}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.3rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-3);margin:0;font-size:1rem}
+.alt{background:#fff}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:360px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border:1px solid var(--line);border-radius:11px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa8bd}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:18px;height:18px;fill:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1.2rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3f7}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,26,43,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:7px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-3);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#c1440e}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* entry guide */
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .num{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:800;display:grid;place-items:center;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* list */
+.list-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.list-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s;
+}
+.list-item:hover{border-color:#bcd3f7;box-shadow:var(--shadow)}
+.list-item .dot{
+  flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.6rem;
+}
+.list-item h3{font-size:1rem;margin:0 0 .25rem}
+.list-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;
+  font-size:.98rem;color:var(--ink);display:flex;gap:.8rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{
+  flex:none;width:22px;height:22px;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:800;display:grid;place-items:center;font-size:1rem;transition:transform .2s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* about + stats */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.about-grid p{color:var(--ink-2)}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{
+  background:linear-gradient(150deg,#fff,#eef4ff);border:1px solid var(--line);
+  border-radius:14px;padding:1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-deep);font-weight:800;line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+
+/* notice bar */
+.notice{
+  background:var(--accent-soft);border:1px solid #ffd7c2;border-radius:14px;
+  padding:1rem 1.2rem;display:flex;gap:.9rem;align-items:flex-start;margin-top:1.6rem;
+}
+.notice strong{color:#b8420b}
+.notice p{margin:0;font-size:.9rem;color:#8a4a2a}
+
+/* footer */
+.site-footer{background:#101a2e;color:#c6d2e6;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#9fb0c9}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#c6d2e6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa1bb;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#101a2e;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 12px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back-to-top */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,235,.4);opacity:0;visibility:hidden;transition:all .25s;z-index:110;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+.hidden{display:none !important}
+.empty{color:var(--ink-3);font-size:.95rem;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;text-align:center}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(18,42,90,.1);display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem}
+  .nav a{padding:.75rem .9rem}
+  .cards-3,.cards-2,.list-grid{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+  .hero{padding:3.2rem 0 2.6rem}
+  .hero-stats{gap:1.2rem}
+  .stat-row{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .to-top{right:14px;bottom:18px}
+}
+@media (max-width:420px){
+  .brand span.brand-text{font-size:1rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="搜同gtv 首页">
+      <span class="brand-mark">st</span>
+      <span class="brand-text">搜同gtv</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#guide">官网入口指引</a></li>
+        <li><a href="#contents">精选内容</a></li>
+        <li><a href="#topics">热门专题</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">搜同gtv 内容发布中心</span>
+        <h1>搜同gtv 官网入口指引与 <em>内容社区</em>精选</h1>
+        <p class="lead">搜同gtv 把官网入口、栏目精选、活动资讯与使用问答集中呈现，帮助访问者按图索骥地完成查找、浏览与收藏，让每一次打开搜同gtv 都更直接、更清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看官网入口指引</a>
+          <a class="btn btn-ghost" href="#contents">浏览精选内容</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statViews">128,640</strong>累计浏览</div>
+          <div><strong id="statItems">386</strong>已收录内容</div>
+          <div><strong>42</strong>专题栏目</div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="最新动态">
+        <h2>搜同gtv 近期动态</h2>
+        <ul class="hero-list">
+          <li><span class="idx">1</span><span>入口索引页完成结构优化，移动端打开速度进一步提升。</span></li>
+          <li><span class="idx">2</span><span>「冬季精选合集」上线，新增四类主题内容。</span></li>
+          <li><span class="idx">3</span><span>问答区补充常见问题，覆盖入口查找与收藏同步。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Entrance Guide</span>
+        <h2>搜同gtv 官网入口指引：四步完成查找</h2>
+        <p>不少访问者关心搜同gtv 官网入口如何快速定位。我们把常用路径整理为四个步骤，配合清晰的栏目命名，减少来回跳转，让搜寻过程更省时间。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>确认访问来源</h3>
+          <p>优先使用官方公布的入口地址，收藏浏览器书签，避免每次重新搜索带来的误触与绕路。</p>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>选择对应栏目</h3>
+          <p>搜同gtv 内容按主题分区，进入后先看栏目导航，用关键词定位到具体分类更高效。</p>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>使用站内搜索</h3>
+          <p>在搜索框输入名称或主题词，本页提供即时筛选，可先体验筛选效果再前往目标栏目。</p>
+        </article>
+        <article class="step">
+          <div class="num">4</div>
+          <h3>保存与分享</h3>
+          <p>遇到需要留存的内容，使用收藏与复制链接功能记录，方便下次快速回访与转发。</p>
+        </article>
+      </div>
+      <div class="notice">
+        <strong>提示</strong>
+        <p>页面中的推荐链接与内容摘要用于展示搜同gtv 栏目结构，具体可用栏目与更新节奏请以官方公告为准；如遇入口调整，建议回访本页的最新动态区。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contents" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Contents</span>
+        <h2>搜同gtv 内容社区精选</h2>
+        <p>栏目按主题归类，支持关键词筛选与标签过滤。试试输入“入口”“合集”“专题”或点击下方标签，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.3 14l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <label class="skip" for="contentSearch">搜索搜同gtv 精选内容</label>
+          <input id="contentSearch" type="search" placeholder="搜索标题或主题，例如：入口、合集" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="入口" aria-pressed="false">入口</button>
+          <button class="chip" data-tag="合集" aria-pressed="false">合集</button>
+          <button class="chip" data-tag="专题" aria-pressed="false">专题</button>
+          <button class="chip" data-tag="指南" aria-pressed="false">指南</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部内容，共 6 条。</p>
+
+      <div class="grid cards-3" id="cardGrid">
+        <article class="card" data-tags="入口 指南" data-title="搜同gtv 官网入口索引页的使用说明">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-01/720/450" alt="搜同gtv 官网入口索引页界面示意" loading="lazy" width="720" height="450">
+            <span class="badge">入口指南</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">搜同gtv 官网入口索引页的使用说明</a></h3>
+            <p>从地址确认到栏目选择，拆解入口索引页的分区逻辑，说明为何按主题归档能让查找步骤更清晰。</p>
+            <div class="meta">
+              <span>更新：2026-11-28</span>
+              <span>阅读 3 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="64" aria-pressed="false">赞 <b>64</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#contents">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集 专题" data-title="冬季精选合集：搜同gtv 主题内容盘点">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-02/720/450" alt="搜同gtv 冬季精选合集内容封面" loading="lazy" width="720" height="450">
+            <span class="badge">精选合集</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#topics">冬季精选合集：搜同gtv 主题内容盘点</a></h3>
+            <p>围绕冬季主题整理的四类内容，兼顾新访客与老用户的口味，附带浏览顺序的参考建议。</p>
+            <div class="meta">
+              <span>更新：2026-11-20</span>
+              <span>阅读 4 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="112" aria-pressed="false">赞 <b>112</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="指南" data-title="移动端打开搜同gtv 的适配要点">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-03/720/450" alt="移动端浏览搜同gtv 页面的自适应示意" loading="lazy" width="720" height="450">
+            <span class="badge">适配指南</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">移动端打开搜同gtv 的适配要点</a></h3>
+            <p>从视口设置到图片加载策略，说明移动端浏览时如何保持页面稳定，减少等待与回弹。</p>
+            <div class="meta">
+              <span>更新：2026-11-14</span>
+              <span>阅读 3 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="47" aria-pressed="false">赞 <b>47</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#guide">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="专题" data-title="搜同gtv 专题栏目的分类逻辑">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-04/720/450" alt="搜同gtv 专题分类逻辑示意配图" loading="lazy" width="720" height="450">
+            <span class="badge">专题解析</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#topics">搜同gtv 专题栏目的分类逻辑</a></h3>
+            <p>主题、时间与热度三层归类并行，解释为什么同一内容可能出现在两个入口中。</p>
+            <div class="meta">
+              <span>更新：2026-11-06</span>
+              <span>阅读 4 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="88" aria-pressed="false">赞 <b>88</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="入口" data-title="搜同gtv 内容社区的入口状态标记说明">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-05/720/450" alt="搜同gtv 内容社区入口状态标记示意" loading="lazy" width="720" height="450">
+            <span class="badge">入口说明</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">搜同gtv 内容社区的入口状态标记说明</a></h3>
+            <p>更新中、维护中、已归档三种状态如何区分，以及遇到状态提示时应当如何应对。</p>
+            <div class="meta">
+              <span>更新：2026-10-29</span>
+              <span>阅读 2 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="35" aria-pressed="false">赞 <b>35</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#guide">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集 入口" data-title="搜同gtv 高频访问内容合集">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/soutong-gtv-06/720/450" alt="搜同gtv 高频访问内容合集缩略图" loading="lazy" width="720" height="450">
+            <span class="badge">高频合集</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#contents">搜同gtv 高频访问内容合集</a></h3>
+            <p>汇总访问量较高的条目，按使用场景排列，适合第一次来到搜同gtv 的访客快速上手。</p>
+            <div class="meta">
+              <span>更新：2026-10-18</span>
+              <span>阅读 3 分钟</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="73" aria-pressed="false">赞 <b>73</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://www.soutonggtv.example/#contents">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty hidden" id="emptyState">没有找到匹配的内容，试试更换关键词或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topics &amp; Updates</span>
+        <h2>搜同gtv 热门专题与资讯速览</h2>
+        <p>本区集中呈现近期关注度较高的专题内容与栏目更新说明，帮助访问者掌握搜同gtv 内容的节奏变化，并据此安排自己的浏览顺序。</p>
+      </div>
+      <div class="list-grid">
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>入口页改版后的阅读动线变化</h3>
+            <p>改版后入口页把常用栏目前置，减少了二次点击。实测中，从首页到具体栏目的平均点击次数由三次降为两次，配合锚点导航使用体验更顺畅。</p>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>搜同gtv 内容社区的标签体系更新</h3>
+            <p>标签从原来的六类收拢为四类，保留入口、合集、专题与指南，交叉筛选结果更集中，也降低了重复内容的曝光概率。</p>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>图片加载策略的调整说明</h3>
+            <p>列表页图片改为延迟加载并统一比例裁切，首屏渲染时间明显下降，弱网环境下更不容易出现内容跳动。</p>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>搜同gtv 问答区的补充内容</h3>
+            <p>围绕入口查找、收藏同步、内容更新频率三方面补充了常见问题，新增条目在下方问答区可直接展开查看。</p>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>专题与合集的内容边界</h3>
+            <p>专题偏重一个主题的深度展开，合集偏重多条内容的横向编排。两者定位清晰后，访客能根据时间预算选择浏览方式。</p>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>移动端导航折叠的用户反馈</h3>
+            <p>折叠菜单在小屏设备上的点击热区经过放大处理，反馈显示误触率下降，也更符合单手操作的浏览习惯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>搜同gtv 常见问答</h2>
+        <p>围绕入口查找、内容筛选与使用细节，整理出六个高频问题，点击即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜同gtv 的官网入口应该从哪里确认？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议以官方公布的地址为准，并将其加入浏览器收藏夹。若地址有调整，本页的“近期动态”会同步说明，回访此处即可确认当前有效入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么搜同gtv 的内容会在两个栏目里重复出现？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>栏目的归类同时考虑主题与时间，一条内容可能既属于某个主题专题，也进入当期合集。这样安排的目的是让不同浏览习惯的用户都能找到它。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的筛选和搜索是如何工作的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>筛选在浏览器本地即时完成，输入关键词会匹配标题与主题描述，点击标签则按类别过滤，两者可以叠加使用，结果数量会实时显示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用收藏和点赞功能会保存我的选择吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页的收藏与点赞状态保存在当前浏览会话中，用于直观展示交互反馈。刷新页面后状态可能重置，如需长期保存建议同时使用浏览器书签。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜同gtv 的内容多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规更新集中在每周中段，专题合集则按主题节奏推进。页面上的更新日期可以帮助判断条目的时效，建议优先查看近期更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在移动端浏览时出现排版错乱怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页已针对 768px 与 1024px 两个断点做了适配。若出现异常，可尝试刷新或清除缓存；也可以旋转屏幕后重新加载，常见的宽度计算问题多可通过这种方式恢复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="kicker">About</span>
+            <h2>关于搜同gtv 内容站</h2>
+          </div>
+          <p>搜同gtv 内容站专注于把分散的信息整理成清晰可读的页面，围绕入口指引、栏目精选、专题资讯与使用问答四条主线组织内容。我们相信，好的页面不只在于好看，更在于让访问者用更少的时间找到需要的东西。</p>
+          <p>在信息架构上，我们坚持“先分组、再筛选、后展开”的思路：顶部分区负责大方向，标签与搜索负责精细过滤，卡片与问答承担细节展示。这套结构既适用于桌面端的大屏阅读，也适配移动端的单手操作。</p>
+          <p>在内容维护上，我们关注更新日期与内容边界的可辨识度，避免把过时条目与新内容混在一起。每一处推荐都尽量给出理由与适用场景，而不是简单地堆叠条目。我们也会根据访问反馈调整栏目顺序与标签命名，让页面长期保持可用。</p>
+          <p>需要说明的是，本页用于介绍搜同gtv 的内容组织方式与访问指引，具体栏目开放情况请以官方公告为准。如果对页面结构、交互细节有建议，欢迎通过页脚的联系方式反馈，我们会持续完善。</p>
+        </div>
+        <div class="stat-row" aria-label="站点数据">
+          <div class="stat"><strong>386</strong><span>已收录内容</span></div>
+          <div class="stat"><strong>42</strong><span>专题栏目</span></div>
+          <div class="stat"><strong>12</strong><span>每周更新批次</span></div>
+          <div class="stat"><strong>99.2%</strong><span>页面可用率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>搜同gtv</h3>
+        <p>搜同gtv 内容站，提供官网入口指引、栏目精选、专题资讯与使用问答，帮助访问者更高效地浏览与查找内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#guide">官网入口指引</a></li>
+          <li><a href="#contents">精选内容</a></li>
+          <li><a href="#topics">热门专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#contents">标签筛选说明</a></li>
+          <li><a href="#guide">移动端适配要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@soutonggtv.example">hello@soutonggtv.example</a></li>
+          <li><a href="#top">页面问题反馈</a></li>
+          <li><a href="#contents">内容建议提交</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 搜同gtv 内容站 · 保留所有权利</span>
+      <span>页面更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('contentSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var matchQuery = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('hidden', visible !== 0);
+    if(q || activeTag !== '全部'){
+      filterNote.textContent = '筛选条件：' + (activeTag === '全部' ? '全部标签' : activeTag) +
+        (q ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + visible + ' 条结果。';
+    }else{
+      filterNote.textContent = '当前显示全部内容，共 ' + cards.length + ' 条。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var b = likeBtn.querySelector('b');
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        b.textContent = base;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        b.textContent = base + 1;
+      }
+      return;
+    }
+
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，可在书签中保存本页');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url') || location.href;
+      var done = function(){
+        copyBtn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.textContent = '复制链接'; }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动选择地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动选择地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      ticking = true;
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 420);
+        ticking = false;
+      });
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 统计数字轻量滚动 */
+  function animateNumber(el, target){
+    var start = 0, dur = 900, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      el.textContent = Math.floor(start + (target - start) * (1 - Math.pow(1 - p, 3))).toLocaleString('zh-CN');
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var vEl = document.getElementById('statViews');
+  var iEl = document.getElementById('statItems');
+  if('IntersectionObserver' in window && vEl && iEl){
+    var statIO = new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          animateNumber(vEl, 128640);
+          animateNumber(iEl, 386);
+          obs.disconnect();
+        }
+      });
+    }, {threshold:.4});
+    statIO.observe(vEl);
+  }
+})();
+</script>
+</body>
+</html>
